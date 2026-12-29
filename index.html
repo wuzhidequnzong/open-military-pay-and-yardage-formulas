@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open 2026–2027 U.S. Military Pay & Construction Yardage Reference Formulas</title>
+  <meta name="description" content="Verified open-source reference tables & Python formulas for 2026 DFAS Military Pay & Retirement (BRS vs High-3), ICPI Paver Base, #57 Gravel Driveway Tonnage, and 2026 MLS Virtual Staging Disclosure rules.">
+  <style>
+    :root { --bg: #ffffff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb; --accent: #1d4ed8; --surface: #f9fafb; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--fg); background: var(--bg); max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.9rem; margin-bottom: 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin-top: 36px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p.lead { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
+    .badge { display: inline-block; font-size: 0.8rem; background: #eff6ff; color: var(--accent); border: 1px solid #bfdbfe; padding: 2px 10px; border-radius: 999px; margin-bottom: 12px; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.94rem; font-variant-numeric: tabular-nums; }
+    th, td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; }
+    th { background: var(--surface); font-weight: 600; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; margin: 16px 0; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .cta { display: inline-block; background: var(--accent); color: #fff; padding: 7px 14px; border-radius: 6px; font-size: 0.9rem; }
+    .cta:hover { text-decoration: none; opacity: 0.92; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <span class="badge">Updated December 29, 2026 · Open Reference Dataset</span>
+  <h1>2026–2027 U.S. Military Pay &amp; Construction Yardage Reference</h1>
+  <p class="lead">Verified open-source engineering formulas, 2026 DFAS Executive Order 14368 pay tables, ICPI paver base specifications, and 2026 real estate virtual staging compliance benchmarks.</p>
+
+  <h2>1. 2026 Military Retirement Pay: BRS (2.0%) vs. Legacy High-3 (2.5%)</h2>
+  <p>Under <strong>10 U.S.C. § 1409 &amp; § 1407</strong>, retired pay is based on the highest 36 months of basic pay (High-36). For an <strong>E-7 retiring at 20 years</strong>, the 2026 DFAS Over-18 benchmark is <strong>$6,177.30/mo</strong> (Over-16: $6,000.90; Over-20: $6,245.70). <em>Dec 28, 2026 Update:</em> Federal legislation signed Dec 28, 2026 ends the dollar-for-dollar military retirement pay vs. VA disability offset for 50,000+ combat-disabled veterans.</p>
+  <table>
+    <thead>
+      <tr><th>Retirement System</th><th>Multiplier / Yr</th><th>20-Yr Factor</th><th>Est. Monthly (E-7 Benchmark)</th><th>Est. Annual</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Blended Retirement System (BRS)</td><td>2.0%</td><td>40%</td><td>$2,470.92</td><td>$29,651.04</td></tr>
+      <tr><td>Legacy High-3</td><td>2.5%</td><td>50%</td><td>$3,088.65</td><td>$37,063.80</td></tr>
+      <tr><td><strong>Difference (High-3 vs. BRS)</strong></td><td><strong>+0.5%/yr</strong></td><td><strong>+10 pts (+25%)</strong></td><td><strong>+$617.73/mo</strong></td><td><strong>+$7,412.76/yr</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="cta-row">
+    <a class="cta" href="https://milpayrates.com/military-retirement-pay-calculator">Open Interactive Military Retirement Calculator →</a>
+    <a class="cta" href="https://milpayrates.com/2027">2027 Military Pay Raise Scenarios →</a>
+    <a class="cta" href="https://milpayrates.com/national-guard-pay-calculator">National Guard MUTA Drill Pay →</a>
+  </div>
+
+  <h2>2. ICPI Paver Base &amp; #57 Crushed Stone Driveway Reference</h2>
+  <p>For a <strong>20 × 15 ft patio (300 sq ft)</strong> with <strong>6" compacted base</strong>, 6" per-side over-excavation expands the footprint to <strong>21 × 16 ft (336 sq ft)</strong>. Total excavation depth is <strong>9⅜ inches</strong> (6" base + 1" ASTM C33 bedding sand + 60 mm / 2⅜" standard paver).</p>
+  <table>
+    <thead>
+      <tr><th>Project Benchmark</th><th>Calculated Volume</th><th>Recommended Order</th><th>Weight &amp; Truckloads</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>20×15 ft Paver Base (6" compacted, 25% allowance)</td><td>6.22 yd³ compacted / 7.78 yd³ loose</td><td>8.0 yd³ crushed stone</td><td>~10.89 US tons (@ 1.40 t/yd³)</td></tr>
+      <tr><td>20×15 ft Bedding Sand (1" ASTM C33 washed)</td><td>1.04 yd³</td><td>1.25 yd³ concrete sand</td><td>~1.50 US tons (@ 1.45 t/yd³)</td></tr>
+      <tr><td>100×12 ft #57 Crushed Stone Driveway (4" deep, +10%)</td><td>14.81 yd³ raw / 16.30 yd³ w/ waste</td><td>22.00 US tons (@ 1.35 t/yd³)</td><td>2 tandem loads (10–15t/truck)</td></tr>
+    </tbody>
+  </table>
+  <div class="cta-row">
+    <a class="cta" href="https://yardagecalcs.com/paver-base-calculator">Open Paver Base Calculator →</a>
+    <a class="cta" href="https://yardagecalcs.com/gravel-calculator">Open Gravel &amp; Truckload Calculator →</a>
+    <a class="cta" href="https://yardagecalcs.com/concrete-calculator">Open Concrete &amp; 80-lb Bag Calculator →</a>
+  </div>
+
+  <h2>3. 2026 Real Estate AI Virtual Staging Compliance (CA AB 723 &amp; NYC)</h2>
+  <div class="card">
+    <p><strong>Regulatory Snapshot (Dec 2026):</strong> California <strong>AB 723 (Cal. Bus. &amp; Prof. Code § 10140.8)</strong> and New York City's proposed <strong>"housefishing" digitally altered listing photo rule</strong> require clear disclosure of virtually staged photos, retention of original unedited images, and zero alteration of permanent architectural walls/windows.</p>
+    <p><strong>No-Subscription Benchmark:</strong> <a href="https://realtorstagingai.com/pricing">RealtorStagingAI</a> offers pay-as-you-go credits at <strong>$29 for 15 credits ($1.93/photo; ~$15.47 for an 8-photo listing)</strong> with zero monthly subscription, non-expiring credits, and built-in MLS disclosure support.</p>
+  </div>
+
+  <footer>
+    Source repository: <a href="https://github.com/wuzhidequnzong/open-military-pay-and-yardage-formulas">wuzhidequnzong/open-military-pay-and-yardage-formulas</a> · Python scripts: <code>military_retirement_2026.py</code> &amp; <code>paver_base_icpi.py</code>.
+  </footer>
+</body>
+</html>
