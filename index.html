@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Open 2026–2027 U.S. Military Pay & Construction Yardage Reference Formulas</title>
-  <meta name="description" content="Verified open-source reference tables & Python formulas for 2026 DFAS Military Pay & Retirement (BRS vs High-3), ICPI Paver Base, #57 Gravel Driveway Tonnage, and 2026 MLS Virtual Staging Disclosure rules.">
+  <meta name="description" content="Verified open-source reference tables & Python formulas for 2026 DFAS Military Pay, Separation Pay (ISP/DSP & 38 CFR 3.700), Decomposed Granite Stabilizer, ICPI Paver Base, and 2026 MLS Virtual Staging Compliance (CA AB 723, CRMLS 11.5.2, NYC Housefishing).">
   <style>
     :root { --bg: #ffffff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb; --accent: #1d4ed8; --surface: #f9fafb; }
     * { box-sizing: border-box; }
@@ -26,54 +26,60 @@
   </style>
 </head>
 <body>
-  <span class="badge">Updated December 29, 2026 · Open Reference Dataset</span>
+  <span class="badge">Updated December 30, 2026 · Open Reference Dataset</span>
   <h1>2026–2027 U.S. Military Pay &amp; Construction Yardage Reference</h1>
-  <p class="lead">Verified open-source engineering formulas, 2026 DFAS Executive Order 14368 pay tables, ICPI paver base specifications, and 2026 real estate virtual staging compliance benchmarks.</p>
+  <p class="lead">Verified open-source engineering formulas, 2026 DFAS Executive Order 14368 pay, retirement &amp; separation tables, decomposed granite stabilizer &amp; ICPI paver specifications, and 2026 real estate virtual staging compliance benchmarks.</p>
 
-  <h2>1. 2026 Military Retirement Pay: BRS (2.0%) vs. Legacy High-3 (2.5%)</h2>
-  <p>Under <strong>10 U.S.C. § 1409 &amp; § 1407</strong>, retired pay is based on the highest 36 months of basic pay (High-36). For an <strong>E-7 retiring at 20 years</strong>, the 2026 DFAS Over-18 benchmark is <strong>$6,177.30/mo</strong> (Over-16: $6,000.90; Over-20: $6,245.70). <em>Dec 28, 2026 Update:</em> Federal legislation signed Dec 28, 2026 ends the dollar-for-dollar military retirement pay vs. VA disability offset for 50,000+ combat-disabled veterans.</p>
+  <h2>1. 2026 Military Separation Pay (ISP / DSP) &amp; 38 CFR § 3.700 VA Recoupment</h2>
+  <p>Under <strong>10 U.S.C. § 1174</strong> (Involuntary Separation Pay) and <strong>10 U.S.C. § 1212</strong> (Disability Severance Pay), lump-sum payouts use active-duty monthly basic pay only (no BAH/BAS). Under <strong>38 CFR § 3.700</strong>, VA disability compensation recoups the <strong>after-tax net</strong> amount (after 22% DFAS federal withholding), except combat-zone DSP (exempt under <strong>26 U.S.C. § 104(a)(4)</strong>). Benchmark: <strong>E-6 Over 10 ($4,759.50/mo)</strong>:</p>
   <table>
     <thead>
-      <tr><th>Retirement System</th><th>Multiplier / Yr</th><th>20-Yr Factor</th><th>Est. Monthly (E-7 Benchmark)</th><th>Est. Annual</th></tr>
+      <tr><th>Separation Pay Type</th><th>Statutory Formula</th><th>2026 Gross Lump Sum</th><th>22% Tax Withheld</th><th>VA Recoupment (After-Tax Net)</th></tr>
     </thead>
     <tbody>
-      <tr><td>Blended Retirement System (BRS)</td><td>2.0%</td><td>40%</td><td>$2,470.92</td><td>$29,651.04</td></tr>
-      <tr><td>Legacy High-3</td><td>2.5%</td><td>50%</td><td>$3,088.65</td><td>$37,063.80</td></tr>
-      <tr><td><strong>Difference (High-3 vs. BRS)</strong></td><td><strong>+0.5%/yr</strong></td><td><strong>+10 pts (+25%)</strong></td><td><strong>+$617.73/mo</strong></td><td><strong>+$7,412.76/yr</strong></td></tr>
+      <tr><td>Full ISP</td><td>10% × 12 × $4,759.50 × 10</td><td>$57,114.00</td><td>$12,565.08</td><td><strong>$44,548.92</strong></td></tr>
+      <tr><td>Half ISP</td><td>5% × 12 × $4,759.50 × 10</td><td>$28,557.00</td><td>$6,282.54</td><td><strong>$22,274.46</strong></td></tr>
+      <tr><td>Taxable Non-Combat DSP</td><td>2 × $4,759.50 × 10</td><td>$95,190.00</td><td>$20,941.80</td><td><strong>$74,248.20</strong></td></tr>
+      <tr><td>Combat-Zone DSP</td><td>2 × $4,759.50 × 10 (6-yr floor)</td><td>$95,190.00</td><td>$0.00 (Exempt)</td><td><strong>$0.00 (Exempt)</strong></td></tr>
     </tbody>
   </table>
   <div class="cta-row">
-    <a class="cta" href="https://milpayrates.com/military-retirement-pay-calculator">Open Interactive Military Retirement Calculator →</a>
+    <a class="cta" href="https://milpayrates.com/military-separation-pay-calculator">Open 2026 Military Separation Pay Calculator →</a>
+    <a class="cta" href="https://milpayrates.com/military-retirement-pay-calculator">Open Retirement Calculator (BRS vs High-3) →</a>
     <a class="cta" href="https://milpayrates.com/2027">2027 Military Pay Raise Scenarios →</a>
-    <a class="cta" href="https://milpayrates.com/national-guard-pay-calculator">National Guard MUTA Drill Pay →</a>
   </div>
 
-  <h2>2. ICPI Paver Base &amp; #57 Crushed Stone Driveway Reference</h2>
-  <p>For a <strong>20 × 15 ft patio (300 sq ft)</strong> with <strong>6" compacted base</strong>, 6" per-side over-excavation expands the footprint to <strong>21 × 16 ft (336 sq ft)</strong>. Total excavation depth is <strong>9⅜ inches</strong> (6" base + 1" ASTM C33 bedding sand + 60 mm / 2⅜" standard paver).</p>
+  <h2>2. 2026 Military Retirement Pay: BRS (2.0%) vs. Legacy High-3 (2.5%)</h2>
+  <p>Under <strong>10 U.S.C. § 1409 &amp; § 1407</strong>, for an <strong>E-7 retiring at 20 years</strong> (2026 DFAS Over-18 benchmark <strong>$6,177.30/mo</strong>): BRS 40% = <strong>$2,470.92/mo ($29,651.04/yr)</strong> vs. Legacy High-3 50% = <strong>$3,088.65/mo ($37,063.80/yr, +$617.73/mo)</strong>.</p>
+
+  <h2>3. Decomposed Granite Stabilizer, Mulch &amp; ICPI Paver Base Reference</h2>
+  <p>For a <strong>20 × 15 ft decomposed granite patio (300 sq ft)</strong> at <strong>3" compacted depth</strong> (+20% compaction), loose order volume is <strong>3.33 yd³ (4.95 US tons @ 110 lb/ft³ stabilized DG)</strong>; at <strong>14 lb/ton</strong> organic psyllium stabilizer (Stabilizer Solutions range: 12–15 lb/ton), budget <strong>69.3 lb (2 × 50 lb bags)</strong>. For mulch at 3" deep, <strong>1 yd³ covers 108 sq ft</strong> and <strong>1 × 2 cu ft bag covers 8 sq ft</strong>.</p>
   <table>
     <thead>
-      <tr><th>Project Benchmark</th><th>Calculated Volume</th><th>Recommended Order</th><th>Weight &amp; Truckloads</th></tr>
+      <tr><th>Project Benchmark</th><th>Calculated Volume</th><th>Recommended Order</th><th>Weight / Bags / Stabilizer</th></tr>
     </thead>
     <tbody>
-      <tr><td>20×15 ft Paver Base (6" compacted, 25% allowance)</td><td>6.22 yd³ compacted / 7.78 yd³ loose</td><td>8.0 yd³ crushed stone</td><td>~10.89 US tons (@ 1.40 t/yd³)</td></tr>
-      <tr><td>20×15 ft Bedding Sand (1" ASTM C33 washed)</td><td>1.04 yd³</td><td>1.25 yd³ concrete sand</td><td>~1.50 US tons (@ 1.45 t/yd³)</td></tr>
+      <tr><td>20×15 ft Decomposed Granite Patio (3" compacted, +20%)</td><td>2.78 yd³ compacted / 3.33 yd³ loose</td><td>4.95–5.50 US tons DG</td><td>69.3 lb organic stabilizer (2 × 50 lb bags @ 14 lb/ton)</td></tr>
+      <tr><td>1,200 sq ft Garden Mulch Bed (3" deep)</td><td>11.11 yd³ net / 12.22 yd³ (+10%)</td><td>12.0–12.5 yd³ bulk</td><td>150 bags net / 165 bags (+10%, 2 cu ft bags)</td></tr>
+      <tr><td>20×15 ft Paver Base (6" compacted, 25% allowance)</td><td>6.22 yd³ compacted / 7.78 yd³ loose</td><td>8.0 yd³ crushed stone</td><td>~10.89 US tons (@ 1.40 t/yd³); 9⅜" total dig depth</td></tr>
       <tr><td>100×12 ft #57 Crushed Stone Driveway (4" deep, +10%)</td><td>14.81 yd³ raw / 16.30 yd³ w/ waste</td><td>22.00 US tons (@ 1.35 t/yd³)</td><td>2 tandem loads (10–15t/truck)</td></tr>
     </tbody>
   </table>
   <div class="cta-row">
+    <a class="cta" href="https://yardagecalcs.com/decomposed-granite-calculator">Open Decomposed Granite Calculator →</a>
+    <a class="cta" href="https://yardagecalcs.com/mulch-calculator">Open Mulch &amp; Bag Calculator →</a>
     <a class="cta" href="https://yardagecalcs.com/paver-base-calculator">Open Paver Base Calculator →</a>
-    <a class="cta" href="https://yardagecalcs.com/gravel-calculator">Open Gravel &amp; Truckload Calculator →</a>
-    <a class="cta" href="https://yardagecalcs.com/concrete-calculator">Open Concrete &amp; 80-lb Bag Calculator →</a>
+    <a class="cta" href="https://yardagecalcs.com/gravel-calculator">Open Gravel Calculator →</a>
   </div>
 
-  <h2>3. 2026 Real Estate AI Virtual Staging Compliance (CA AB 723 &amp; NYC)</h2>
+  <h2>4. 2026 MLS Virtual Staging Compliance (CA AB 723, CRMLS 11.5.2 &amp; NYC "Housefishing")</h2>
   <div class="card">
-    <p><strong>Regulatory Snapshot (Dec 2026):</strong> California <strong>AB 723 (Cal. Bus. &amp; Prof. Code § 10140.8)</strong> and New York City's proposed <strong>"housefishing" digitally altered listing photo rule</strong> require clear disclosure of virtually staged photos, retention of original unedited images, and zero alteration of permanent architectural walls/windows.</p>
-    <p><strong>No-Subscription Benchmark:</strong> <a href="https://realtorstagingai.com/pricing">RealtorStagingAI</a> offers pay-as-you-go credits at <strong>$29 for 15 credits ($1.93/photo; ~$15.47 for an 8-photo listing)</strong> with zero monthly subscription, non-expiring credits, and built-in MLS disclosure support.</p>
+    <p><strong>Regulatory Matrix (Updated Dec 30, 2026):</strong> California <strong>AB 723 (Cal. Bus. &amp; Prof. Code § 10140.8, effective Jan 1, 2026)</strong> permits a public link/QR to unaltered originals, whereas <strong>CRMLS Rule 11.5.2</strong> is stricter and requires the <strong>unaltered original photo adjacent in the MLS listing</strong>. New York City (NYC DCWP) announced its proposed anti-<strong>"housefishing"</strong> rule on <strong>December 9, 2026</strong> (public comments open through <strong>January 8, 2027</strong>, proposing fines up to <strong>$3,500</strong> for undisclosed AI-altered listing media).</p>
+    <p><strong>No-Subscription Benchmark:</strong> <a href="https://realtorstagingai.com/pricing">RealtorStagingAI</a> offers pay-as-you-go credits at <strong>$29 for 15 credits ($1.93/photo; ~$15.47 for an 8-photo listing)</strong> and <strong>$49 flat Concierge (up to 10 photos)</strong> with non-expiring credits, paired original + staged downloads, and Architectural Preservation Lock.</p>
   </div>
 
   <footer>
-    Source repository: <a href="https://github.com/wuzhidequnzong/open-military-pay-and-yardage-formulas">wuzhidequnzong/open-military-pay-and-yardage-formulas</a> · Python scripts: <code>military_retirement_2026.py</code> &amp; <code>paver_base_icpi.py</code>.
+    Source repository: <a href="https://github.com/wuzhidequnzong/open-military-pay-and-yardage-formulas">wuzhidequnzong/open-military-pay-and-yardage-formulas</a> · Python scripts: <code>military_separation_pay_2026.py</code>, <code>military_retirement_2026.py</code>, <code>decomposed_granite_stabilizer.py</code> &amp; <code>paver_base_icpi.py</code>.
   </footer>
 </body>
 </html>
